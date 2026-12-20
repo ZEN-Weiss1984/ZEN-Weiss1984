@@ -80,7 +80,8 @@
       <br>
       <sub>Rui Zhao, Kaiming Yang, Jifeng Zhu, Siyang Chen, Ziqi Wang, Weijia Wu, Kevin Qinghong Lin, Heng Wang, Mike Zheng Shou</sub>
       <br><br>
-      <img src="https://img.shields.io/badge/arXiv-2026-B31B1B?style=flat-square" />
+      <img src="https://img.shields.io/badge/ICML%202026%20FoGen%20Workshop-Spotlight-00D4AA?style=flat-square" alt="ICML 2026 FoGen Workshop (Spotlight)" />
+      <br>
       <img src="https://img.shields.io/badge/Video%20Generation-4285F4?style=flat-square" />
       <img src="https://img.shields.io/badge/Robot%20Manipulation-FF6F61?style=flat-square" />
       <img src="https://img.shields.io/badge/Embodied%20AI-9B59B6?style=flat-square" />
