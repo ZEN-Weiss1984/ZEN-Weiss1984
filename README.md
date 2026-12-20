@@ -40,6 +40,40 @@
 <table>
   <tr>
     <td width="70%">
+      <a href="https://arxiv.org/abs/2610.32772">
+        <b>Direction-Aware Token Credit Assignment with Reward-Model Gradients</b>
+      </a>
+      <br>
+      <sub>Yikuan Hu<sup>*</sup>, Jifeng Zhu<sup>*</sup>, Minle Su<sup>*</sup>, Jiaqin Yue, Gujie Shao, Yanzhe Chen, Haoxuan Jia, Haoran Xu, Wangzhou Dai</sub>
+      <br>
+      <sub><sup>*</sup> Equal Contribution (Co-first Authors)</sub>
+      <br><br>
+      <img src="https://img.shields.io/badge/ICLR-2027-00D4AA?style=flat-square" alt="ICLR 2027" />
+      <img src="https://img.shields.io/badge/GRPO-4285F4?style=flat-square" alt="GRPO" />
+      <img src="https://img.shields.io/badge/Credit%20Assignment-FF6F61?style=flat-square" alt="Credit Assignment" />
+      <img src="https://img.shields.io/badge/Reward%20Models-9B59B6?style=flat-square" alt="Reward Models" />
+      <br>
+      <sub>DATC uses reward-model gradients to estimate how each token update would affect reward and gives more weight to GRPO updates with larger predicted gains.</sub>
+    </td>
+    <td width="30%" align="center">
+      <a href="https://arxiv.org/abs/2610.32772">
+        <img src="https://img.shields.io/badge/arXiv-2610.32772-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv 2610.32772" />
+      </a>
+      <br><br>
+      <a href="https://arxiv.org/pdf/2610.32772">
+        <img src="https://img.shields.io/badge/PDF-Download-00D4AA?style=for-the-badge" alt="Download PDF" />
+      </a>
+      <br><br>
+      <a href="https://datc-project.github.io/">
+        <img src="https://img.shields.io/badge/Project-Page-4285F4?style=for-the-badge" alt="Project Page" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><br></td>
+  </tr>
+  <tr>
+    <td width="70%">
       <a href="https://arxiv.org/abs/2606.04811">
         <b>Dream.exe: Can Video Generation Models Dream Executable Robot Manipulation?</b>
       </a>
